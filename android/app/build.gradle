@@ -1,0 +1,12 @@
+
+// Android - خذ وهات - المرحلة 4: تجهيز Google Play
+plugins { id 'com.android.application'; id 'kotlin-android'; id 'dev.flutter.flutter-gradle-plugin'; id 'com.google.gms.google-services' }
+android {
+  namespace 'com.khodwhat.app'
+  compileSdk 34
+  defaultConfig { applicationId 'com.khodwhat.app'; minSdk 21; targetSdk 34; versionCode 1; versionName '1.0.0' }
+  // ملاحظة: لتوقيع النسخة النهائية، أنشئ keystore باسمك وضع بياناته في key.properties - لا تستخدم أي keystore باسم المطور
+  signingConfigs { release { // املأها من key.properties الخاص بك
+  } }
+  buildTypes { release { signingConfig signingConfigs.release; minifyEnabled true; shrinkResources true } }
+}
