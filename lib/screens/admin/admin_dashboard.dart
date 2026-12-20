@@ -4,7 +4,7 @@ import '../../theme/app_theme.dart';
 import '../../services/admin_service.dart';
 class AdminDashboard extends StatefulWidget { const AdminDashboard({super.key}); @override State<AdminDashboard> createState()=>_AdminDashboardState(); }
 class _AdminDashboardState extends State<AdminDashboard> {
-  final _admin = AdminService(); final _areaCtrl = TextEditingController();
+  final admin = AdminService(); final _areaCtrl = TextEditingController();
   final _areas = ['العبور','مدينتي','الرحاب'];
   @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: const Text('لوحة تحكم المشرف'), backgroundColor: AppColors.navy),
     body: ListView(padding: const EdgeInsets.all(16), children:[
