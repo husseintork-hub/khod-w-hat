@@ -15,7 +15,7 @@ class _PhoneAuthScreenState extends State<PhoneAuthScreen> {
       const SizedBox(height: 12),
       TextField(controller: _phone, keyboardType: TextInputType.phone, decoration: const InputDecoration(labelText: 'رقم الموبايل  +20', border: OutlineInputBorder())),
       const SizedBox(height: 12),
-      DropdownButtonFormField<String>(value: _area, decoration: const InputDecoration(labelText: 'المنطقة', border: OutlineInputBorder()), items: AreasConfig.launchAreas.map((a) => DropdownMenuItem(value: a, child: Text(a))).toList(), onChanged: (v) => setState(() => _area = v!)),
+      DropdownButtonFormField<String>(initialValue: _area, decoration: const InputDecoration(labelText: 'المنطقة', border: OutlineInputBorder()), items: AreasConfig.launchAreas.map((a) => DropdownMenuItem(value: a, child: Text(a))).toList(), onChanged: (v) => setState(() => _area = v!)),
       if (_codeSent) ...[const SizedBox(height: 12), TextField(controller: _code, keyboardType: TextInputType.number, decoration: const InputDecoration(labelText: 'كود OTP', border: OutlineInputBorder()))],
       const SizedBox(height: 20),
       ElevatedButton(onPressed: () async {
